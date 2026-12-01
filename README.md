@@ -248,3 +248,14 @@
 | Status      | Complete                                                                        |
 | Self Grade  | 100/100                                                                         |
 | Notes       | Solved the Problemsss                                                           |
+
+### L7-Recursions
+
+| Name        | Value                                                                           |
+| :---------- | :------------------------------------------------------------------------------ |
+| Name        | Menu                                                                            |
+| Description | Recursion                                                                       |
+| Due Date    | 30-Nov-2026                                                                     |
+| Status      | Complete                                                                        |
+| Self Grade  | 100/100                                                                         |
+| Notes       | Solved the Problemsss                                                           |
