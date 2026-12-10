@@ -9,6 +9,20 @@
 | **Mav Username**    | rsstransky                                     |
 | **GitHub Username** | stranskyrichard00                              |
 
+## Final Project
+
+| Name        | Value                                                                           |
+| :---------- | :------------------------------------------------------------------------------ |
+| Name        | Final Project                                                                   |
+| Description | Airplane reservation list                                                       |
+| Instruction | Pick one of the 8 options to reserve your flight by using numers 1-7 or the     |
+| number 0. To build the program use "make build". To run the program use "make run". To test   |
+| use the command "make doctest".                                                               |
+| Due Date    | 21-Aug-2026                                                                     |
+| Status      | Complete                                                                        |
+| Self Grade  | 95/100                                                                          |
+| Notes       | completed required steps for the final                                          |
+
 
 ## Assignments
 
