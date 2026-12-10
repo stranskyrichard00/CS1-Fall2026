@@ -101,13 +101,24 @@
 | Self Grade  | 100/100                                                                         |
 | Notes       | completed the solution                                                          |
 
-### Assignment A6-README
+### Assignment A8-README
 
 | Name        | Value                                                                           |
 | :---------- | :------------------------------------------------------------------------------ |
 | Name        | A6-README                                                                       |
 | Description | Vector!!!!!!!!!!!                                                               |
 | Due Date    | 11-Nov-2026                                                                     |
+| Status      | Complete                                                                        |
+| Self Grade  | 100/100                                                                         |
+| Notes       | completed the solution                                                          |
+
+### Assignment A9-README
+
+| Name        | Value                                                                           |
+| :---------- | :------------------------------------------------------------------------------ |
+| Name        | A6-README                                                                       |
+| Description | RECURSION                                                                       |
+| Due Date    | 2-Dec-2026                                                                      |
 | Status      | Complete                                                                        |
 | Self Grade  | 100/100                                                                         |
 | Notes       | completed the solution                                                          |
